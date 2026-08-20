@@ -1,0 +1,117 @@
+version: "3.8"
+
+services:
+  public:
+    container_name: public
+    image: mongo:7.0.3
+    command: ["--replSet", "rs0", "--bind_ip_all"]
+    ports:
+      - 27018:27017
+    volumes:
+      - ./tests/test-data:/data/test-data
+      - ./scripts:/scripts
+      - public_data:/data/db
+      - public_conf:/data/configdb
+    healthcheck:
+      test: bash /scripts/public_conf.sh
+      interval: 5s
+      timeout: 30s
+      start_period: 0s
+      start_interval: 1s
+      retries: 30
+    networks:
+      - optics-net
+
+  curation:
+    container_name: curation
+    image: mongo:7.0.3
+    command: ["--replSet", "rs1", "--bind_ip_all"]
+    ports:
+      - 27019:27017
+    volumes:
+      - ./tests/test-data:/data/test-data
+      - ./scripts:/scripts
+      - curation_data:/data/db
+      - curation_conf:/data/configdb
+    healthcheck:
+      test: bash /scripts/curation_conf.sh
+      interval: 5s
+      timeout: 30s
+      start_period: 0s
+      start_interval: 1s
+      retries: 30
+    networks:
+      - optics-net
+
+  conf:
+    container_name: conf
+    image: mongo:7.0.3
+    command: ["--replSet", "rs2", "--bind_ip_all"]
+    ports:
+      - 27020:27017
+    volumes:
+      - ./tests/test-data:/data/test-data
+      - ./scripts:/scripts
+      - conf_data:/data/db
+      - conf_conf:/data/configdb
+    healthcheck:
+      test: bash /scripts/conf_conf.sh
+      interval: 5s
+      timeout: 30s
+      start_period: 0s
+      start_interval: 1s
+      retries: 30
+    networks:
+      - optics-net
+
+  application:
+    container_name: optics-api
+    image: optics-api-image
+    build:
+      context: .
+      dockerfile: ./docker/web/Dockerfile
+    environment:
+      - PYTHONUNBUFFERED=1
+    ports:
+      - 8000:80
+    networks:
+      - optics-net
+
+  redis:
+    container_name: redis
+    image: redis
+    ports:
+      - 6379:6379
+    networks:
+      - optics-net
+
+  celery_worker:
+    container_name: celery_worker
+    image: optics-api-image
+    command: celery -A app.tasks worker --pool=solo --loglevel=info
+    depends_on:
+      - redis
+      - application
+    networks:
+      - optics-net
+
+  flower:
+    container_name: flower
+    image: mher/flower
+    command: ['celery', '--broker=redis://redis:6379','flower']
+    ports:
+      - 5555:5555
+    networks:
+      - optics-net
+
+volumes:
+  public_conf:
+  public_data:
+  curation_conf:
+  curation_data:
+  conf_conf:
+  conf_data:
+
+networks:
+  optics-net:
+    driver: bridge

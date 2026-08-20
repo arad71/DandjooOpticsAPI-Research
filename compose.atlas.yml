@@ -1,0 +1,27 @@
+services:
+  public:
+    profiles:
+      - local-mongo
+
+  curation:
+    profiles:
+      - local-mongo
+
+  conf:
+    profiles:
+      - local-mongo
+
+  application:
+    environment:
+      - PYTHONUNBUFFERED=1
+      - CONF_URI=mongodb://host.docker.internal:27017/?directConnection=true
+      - CONF_DB=conf
+      - CONF_COLLECTION=conf
+    ports: !override
+      - 8002:80
+
+  celery_worker:
+    environment:
+      - CONF_URI=mongodb://host.docker.internal:27017/?directConnection=true
+      - CONF_DB=conf
+      - CONF_COLLECTION=conf

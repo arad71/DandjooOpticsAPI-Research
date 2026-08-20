@@ -1,0 +1,1806 @@
+[
+  {
+    "persistent_id": "2022GQHZG4fa29c8",
+    "bundles": [
+      "Revisit archived"
+    ],
+    "creation_time": {
+      "$date": "2022-06-15T15:18:37.171Z"
+    },
+    "curations": [
+      {
+        "_id": {
+          "$oid": "62aadb0c2eb2b553830fcf4a"
+        },
+        "persistent_id": "2022GQHaE187c9e9",
+        "creation_time": {
+          "$date": "2022-06-15T15:18:37.171Z"
+        },
+        "last_updated": {
+          "$date": "2022-09-02T16:17:10.722Z"
+        },
+        "assigned_to": null,
+        "status": "PUBLISHED",
+        "index": 0,
+        "submission_id": "2022GQHZG4fa29c8",
+        "mappings": {
+          "location": {
+            "latitude": "dwc:decimalLatitude",
+            "longitude": "dwc:decimalLongitude"
+          },
+          "taxon": {
+            "field_scientific_name": "dwc:scientificName"
+          },
+          "date_observed_collected": "dwc:eventDate",
+          "sub_species": null,
+          "count": null,
+          "method_protocol": null,
+          "identification_basis": null,
+          "field_identification": null,
+          "date_identified": null,
+          "collector": "COLLECTOR",
+          "identified_by": null,
+          "identification_ambiguity": null,
+          "identification_notes": null,
+          "scientific_name_publisher": "AUTHOR",
+          "taxonomic_rank": null,
+          "organism_remarks": null,
+          "presence_absence": null,
+          "preparations": null,
+          "genomic_sequence_information": null,
+          "life_stage": null,
+          "reproductive_state": null,
+          "native_introduced_feral": "NATURALISD",
+          "geographic_uncertainty": "ACCURACY_M",
+          "area_locality_of_occurrence": "SITE_NAME",
+          "habitat": null,
+          "human_observation_id": null,
+          "specimen_id": null
+        },
+        "metadata": {
+          "submitter": "DBCA (Biodiversity Conservation & Attractions)",
+          "dataset": "Threatened Flora Seed Centre Observations",
+          "comments": "Initial data seed with API",
+          "datatype": "Species occurrence data",
+          "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2022GQHZG4fa29c8/TFSC_OBS_noDups-ver5.csv",
+          "datum": "WGS84",
+          "rights_holder": null
+        },
+        "comments": [
+          {
+            "timestamp": {
+              "$date": "2022-06-15T15:18:37.776Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curation created."
+          },
+          {
+            "timestamp": {
+              "$date": "2022-06-15T15:18:37.776Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [None]: Mappings locked, curation now IN_PROGRESS"
+          },
+          {
+            "timestamp": {
+              "$date": "2022-06-15T15:18:37.776Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [None]: Curation marked complete."
+          },
+          {
+            "timestamp": {
+              "$date": "2022-06-15T15:18:37.776Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Records published to Federal BRD with reference ID b2dcffcc-120d-4edf-8075-998e7154da77"
+          },
+          {
+            "timestamp": {
+              "$date": "2022-06-21T08:04:30.891Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Records published to Federal BDR with reference ID e1378fe3-edcb-4c6c-baf0-d88d578c00d4"
+          },
+          {
+            "timestamp": {
+              "$date": "2022-09-02T16:17:10.722Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [ANONYMOUS]: Records published to Federal BDR with reference ID a47c03ad-c5e7-4bf3-a045-0eeb32a9556f"
+          }
+        ],
+        "mandatory_mappings_locked": true,
+        "curation_complete": true,
+        "errors": null
+      }
+    ],
+    "current_curation": {
+      "_id": {
+        "$oid": "62aadb0c2eb2b553830fcf4a"
+      },
+      "persistent_id": "2022GQHaE187c9e9",
+      "creation_time": {
+        "$date": "2022-06-15T15:18:37.171Z"
+      },
+      "last_updated": {
+        "$date": "2022-09-02T16:17:10.722Z"
+      },
+      "assigned_to": null,
+      "status": "PUBLISHED",
+      "index": 0,
+      "submission_id": "2022GQHZG4fa29c8",
+      "mappings": {
+        "location": {
+          "latitude": "dwc:decimalLatitude",
+          "longitude": "dwc:decimalLongitude"
+        },
+        "taxon": {
+          "field_scientific_name": "dwc:scientificName"
+        },
+        "date_observed_collected": "dwc:eventDate",
+        "sub_species": null,
+        "count": null,
+        "method_protocol": null,
+        "identification_basis": null,
+        "field_identification": null,
+        "date_identified": null,
+        "collector": "COLLECTOR",
+        "identified_by": null,
+        "identification_ambiguity": null,
+        "identification_notes": null,
+        "scientific_name_publisher": "AUTHOR",
+        "taxonomic_rank": null,
+        "organism_remarks": null,
+        "presence_absence": null,
+        "preparations": null,
+        "genomic_sequence_information": null,
+        "life_stage": null,
+        "reproductive_state": null,
+        "native_introduced_feral": "NATURALISD",
+        "geographic_uncertainty": "ACCURACY_M",
+        "area_locality_of_occurrence": "SITE_NAME",
+        "habitat": null,
+        "human_observation_id": null,
+        "specimen_id": null
+      },
+      "metadata": {
+        "submitter": "DBCA (Biodiversity, Conservation and Attractions)",
+        "dataset": "Threatened Flora Seed Centre Observations",
+        "comments": "Initial data seed with API",
+        "datatype": "Species occurrence data",
+        "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2022GQHZG4fa29c8/TFSC_OBS_noDups-ver5.csv",
+        "datum": "WGS84",
+        "rights_holder": null
+      },
+      "comments": [
+        {
+          "timestamp": {
+            "$date": "2022-06-15T15:18:37.776Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curation created."
+        },
+        {
+          "timestamp": {
+            "$date": "2022-06-15T15:18:37.776Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [None]: Mappings locked, curation now IN_PROGRESS"
+        },
+        {
+          "timestamp": {
+            "$date": "2022-06-15T15:18:37.776Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [None]: Curation marked complete."
+        },
+        {
+          "timestamp": {
+            "$date": "2022-06-15T15:18:37.776Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Records published to Federal BRD with reference ID b2dcffcc-120d-4edf-8075-998e7154da77"
+        },
+        {
+          "timestamp": {
+            "$date": "2022-06-21T08:04:30.891Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Records published to Federal BDR with reference ID e1378fe3-edcb-4c6c-baf0-d88d578c00d4"
+        },
+        {
+          "timestamp": {
+            "$date": "2022-09-02T16:17:10.722Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [ANONYMOUS]: Records published to Federal BDR with reference ID a47c03ad-c5e7-4bf3-a045-0eeb32a9556f"
+        }
+      ],
+      "mandatory_mappings_locked": true,
+      "curation_complete": true,
+      "errors": null
+    },
+    "current_curation_index": 0,
+    "last_updated": {
+      "$date": "2022-12-16T02:46:00.248Z"
+    },
+    "metadata": {
+      "submitter": "DBCA (Biodiversity Conservation & Attractions)",
+      "dataset": "Threatened Flora Seed Centre Observations",
+      "comments": "Initial data seed with API",
+      "datatype": "Species occurrence data",
+      "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2022GQHZG4fa29c8/TFSC_OBS_noDups-ver5.csv",
+      "datum": "WGS84"
+    },
+    "original_mappings": {
+      "location": {
+        "latitude": "dwc:decimalLatitude",
+        "longitude": "dwc:decimalLongitude"
+      },
+      "taxon": {
+        "field_scientific_name": "dwc:scientificName"
+      },
+      "date_observed_collected": "dwc:eventDate",
+      "sub_species": null,
+      "count": null,
+      "method_protocol": null,
+      "identification_basis": null,
+      "field_identification": null,
+      "date_identified": null,
+      "collector": "COLLECTOR",
+      "identified_by": null,
+      "identification_ambiguity": null,
+      "identification_notes": null,
+      "scientific_name_publisher": "AUTHOR",
+      "taxonomic_rank": null,
+      "organism_remarks": null,
+      "presence_absence": null,
+      "preparations": null,
+      "genomic_sequence_information": null,
+      "life_stage": null,
+      "reproductive_state": null,
+      "native_introduced_feral": "NATURALISD",
+      "geographic_uncertainty": "ACCURACY_M",
+      "area_locality_of_occurrence": "SITE_NAME",
+      "habitat": null
+    },
+    "status": "PUBLISHED",
+    "submitter_id": null
+  },
+  {
+    "persistent_id": "2023BRFnMde7e0e4",
+    "bundles": [],
+    "creation_time": {
+      "$date": "2023-01-17T05:39:12.911Z"
+    },
+    "curations": [
+      {
+        "_id": {
+          "$oid": "63c6349337220bbef8a63366"
+        },
+        "persistent_id": "2023BRFnf56dc84b",
+        "creation_time": {
+          "$date": "2023-01-17T05:39:31.356Z"
+        },
+        "last_updated": {
+          "$date": "2023-01-17T05:41:59.636Z"
+        },
+        "assigned_to": "52",
+        "status": "PUBLISHED",
+        "index": 0,
+        "submission_id": "2023BRFnMde7e0e4",
+        "mappings": {
+          "location": {
+            "latitude": "LATITUDE",
+            "longitude": "LONGITUDE"
+          },
+          "taxon": {
+            "field_scientific_name": "dwc:scientificName"
+          },
+          "date_observed_collected": "dwc:eventDate",
+          "sub_species": null,
+          "count": null,
+          "method_protocol": null,
+          "identification_basis": null,
+          "field_identification": "NAME",
+          "date_identified": null,
+          "collector": null,
+          "identified_by": null,
+          "identification_ambiguity": null,
+          "identification_notes": null,
+          "scientific_name_publisher": null,
+          "taxonomic_rank": null,
+          "organism_remarks": null,
+          "presence_absence": null,
+          "preparations": null,
+          "genomic_sequence_information": null,
+          "life_stage": null,
+          "reproductive_state": null,
+          "native_introduced_feral": null,
+          "geographic_uncertainty": "ACCURACY_M",
+          "area_locality_of_occurrence": "SITE_NAME",
+          "habitat": "LANDFORM",
+          "human_observation_id": "SRC_REC_ID",
+          "specimen_id": "VOUCHER_SP"
+        },
+        "metadata": {
+          "submitter": "DBCA (Biodiversity, Conservation & Attractions)",
+          "dataset": "Threatened Flora Seed Centre Observations",
+          "comments": null,
+          "datatype": "Species occurrence data",
+          "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2023BRFnMde7e0e4/TFSC_OBS-nameError%20-%20Ready%20to%20publish.csv",
+          "datum": "WGS84",
+          "rights_holder": "DBCA (Biodiversity, Conservation & Attractions)"
+        },
+        "comments": [
+          {
+            "timestamp": {
+              "$date": "2023-01-17T05:39:31.356Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curation created."
+          },
+          {
+            "timestamp": {
+              "$date": "2023-01-17T05:39:36.236Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [52]: Reassigned from None to 52"
+          },
+          {
+            "timestamp": {
+              "$date": "2023-01-17T05:40:30.198Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [52]: Mappings locked, curation now IN_PROGRESS"
+          },
+          {
+            "timestamp": {
+              "$date": "2023-01-17T05:41:46.238Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [52]: Curation marked complete."
+          },
+          {
+            "timestamp": {
+              "$date": "2023-01-17T05:41:59.634Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [52]: Fed BDR Push = False, 2 records published to Dandjoo."
+          }
+        ],
+        "mandatory_mappings_locked": true,
+        "curation_complete": true,
+        "errors": null
+      }
+    ],
+    "current_curation": {
+      "_id": {
+        "$oid": "63c6349337220bbef8a63366"
+      },
+      "persistent_id": "2023BRFnf56dc84b",
+      "creation_time": {
+        "$date": "2023-01-17T05:39:31.356Z"
+      },
+      "last_updated": {
+        "$date": "2023-01-17T05:41:59.636Z"
+      },
+      "assigned_to": "52",
+      "status": "PUBLISHED",
+      "index": 0,
+      "submission_id": "2023BRFnMde7e0e4",
+      "mappings": {
+        "location": {
+          "latitude": "LATITUDE",
+          "longitude": "LONGITUDE"
+        },
+        "taxon": {
+          "field_scientific_name": "dwc:scientificName"
+        },
+        "date_observed_collected": "dwc:eventDate",
+        "sub_species": null,
+        "count": null,
+        "method_protocol": null,
+        "identification_basis": null,
+        "field_identification": "NAME",
+        "date_identified": null,
+        "collector": null,
+        "identified_by": null,
+        "identification_ambiguity": null,
+        "identification_notes": null,
+        "scientific_name_publisher": null,
+        "taxonomic_rank": null,
+        "organism_remarks": null,
+        "presence_absence": null,
+        "preparations": null,
+        "genomic_sequence_information": null,
+        "life_stage": null,
+        "reproductive_state": null,
+        "native_introduced_feral": null,
+        "geographic_uncertainty": "ACCURACY_M",
+        "area_locality_of_occurrence": "SITE_NAME",
+        "habitat": "LANDFORM",
+        "human_observation_id": "SRC_REC_ID",
+        "specimen_id": "VOUCHER_SP"
+      },
+      "metadata": {
+        "submitter": "DBCA (Biodiversity, Conservation and Attractions)",
+        "dataset": "Threatened Flora Seed Centre Observations",
+        "comments": null,
+        "datatype": "Species occurrence data",
+        "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2023BRFnMde7e0e4/TFSC_OBS-nameError%20-%20Ready%20to%20publish.csv",
+        "datum": "WGS84",
+        "rights_holder": "DBCA (Biodiversity, Conservation & Attractions)"
+      },
+      "comments": [
+        {
+          "timestamp": {
+            "$date": "2023-01-17T05:39:31.356Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curation created."
+        },
+        {
+          "timestamp": {
+            "$date": "2023-01-17T05:39:36.236Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [52]: Reassigned from None to 52"
+        },
+        {
+          "timestamp": {
+            "$date": "2023-01-17T05:40:30.198Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [52]: Mappings locked, curation now IN_PROGRESS"
+        },
+        {
+          "timestamp": {
+            "$date": "2023-01-17T05:41:46.238Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [52]: Curation marked complete."
+        },
+        {
+          "timestamp": {
+            "$date": "2023-01-17T05:41:59.634Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [52]: Fed BDR Push = False, 2 records published to Dandjoo."
+        }
+      ],
+      "mandatory_mappings_locked": true,
+      "curation_complete": true,
+      "errors": null
+    },
+    "current_curation_index": 0,
+    "last_updated": {
+      "$date": "2023-01-17T05:41:59.636Z"
+    },
+    "metadata": {
+      "submitter": "DBCA (Biodiversity, Conservation & Attractions)",
+      "dataset": "Threatened Flora Seed Centre Observations",
+      "comments": null,
+      "datatype": "Species occurrence data",
+      "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2023BRFnMde7e0e4/TFSC_OBS-nameError%20-%20Ready%20to%20publish.csv",
+      "datum": "WGS84",
+      "rights_holder": "DBCA (Biodiversity, Conservation & Attractions)"
+    },
+    "original_mappings": {
+      "location": {
+        "latitude": "LATITUDE",
+        "longitude": "LONGITUDE"
+      },
+      "taxon": {
+        "field_scientific_name": "dwc:scientificName"
+      },
+      "date_observed_collected": "dwc:eventDate",
+      "sub_species": null,
+      "count": null,
+      "method_protocol": null,
+      "identification_basis": null,
+      "field_identification": null,
+      "date_identified": null,
+      "collector": null,
+      "identified_by": null,
+      "identification_ambiguity": null,
+      "identification_notes": null,
+      "scientific_name_publisher": null,
+      "taxonomic_rank": null,
+      "organism_remarks": null,
+      "presence_absence": null,
+      "preparations": null,
+      "genomic_sequence_information": null,
+      "life_stage": null,
+      "reproductive_state": null,
+      "native_introduced_feral": null,
+      "geographic_uncertainty": null,
+      "area_locality_of_occurrence": null,
+      "habitat": null,
+      "human_observation_id": null,
+      "specimen_id": null
+    },
+    "status": "PUBLISHED",
+    "submitter_id": 52
+  },
+  {
+    "persistent_id": "2023ESCx272b2d67",
+    "bundles": [
+      "Revisit archived"
+    ],
+    "creation_time": {
+      "$date": "2023-04-18T02:49:53.469Z"
+    },
+    "curations": [
+      {
+        "_id": {
+          "$oid": "643e3b5321412bf96831c2e7"
+        },
+        "persistent_id": "2023ESGoTc314d5a",
+        "creation_time": {
+          "$date": "2023-04-18T06:40:19.799Z"
+        },
+        "last_updated": {
+          "$date": "2023-04-18T06:43:33.241Z"
+        },
+        "assigned_to": "52",
+        "status": "PUBLISHED",
+        "index": 0,
+        "submission_id": "2023ESCx272b2d67",
+        "mappings": {
+          "location": {
+            "latitude": "dwc:decimalLatitude",
+            "longitude": "dwc:decimalLongitude"
+          },
+          "taxon": {
+            "field_scientific_name": "dwc:scientificName"
+          },
+          "date_observed_collected": "dwc:eventDate",
+          "sub_species": null,
+          "count": null,
+          "method_protocol": null,
+          "identification_basis": null,
+          "field_identification": "NAME",
+          "date_identified": null,
+          "collector": "COLLECTOR",
+          "identified_by": null,
+          "identification_ambiguity": null,
+          "identification_notes": "DESCRIPTIO",
+          "scientific_name_publisher": null,
+          "taxonomic_rank": null,
+          "organism_remarks": "COMMENTS",
+          "presence_absence": null,
+          "preparations": null,
+          "genomic_sequence_information": null,
+          "life_stage": null,
+          "reproductive_state": null,
+          "native_introduced_feral": null,
+          "geographic_uncertainty": "ACCURACY_M",
+          "area_locality_of_occurrence": "SITE_NAME",
+          "habitat": "LANDFORM",
+          "human_observation_id": "SRC_REC_ID",
+          "specimen_id": "VOUCHER_SP"
+        },
+        "metadata": {
+          "submitter": "DBCA (Biodiversity, Conservation and Attractions)",
+          "dataset": "Threatened Flora Seed Centre Observations",
+          "comments": null,
+          "datatype": "Species occurrence data",
+          "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2023ESCx272b2d67/TFSC_OBS_DUPLICATEDRECORDS.xlsx",
+          "datum": "WGS84",
+          "rights_holder": "DBCA (Biodiversity, Conservation and Attractions)"
+        },
+        "comments": [
+          {
+            "timestamp": {
+              "$date": "2023-04-18T06:40:19.800Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curation created."
+          },
+          {
+            "timestamp": {
+              "$date": "2023-04-18T06:41:33.805Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [52]: Mappings locked, curation now IN_PROGRESS"
+          },
+          {
+            "timestamp": {
+              "$date": "2023-04-18T06:43:22.919Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [52]: Reassigned from None to 52"
+          },
+          {
+            "timestamp": {
+              "$date": "2023-04-18T06:43:28.342Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [52]: Curation marked complete."
+          },
+          {
+            "timestamp": {
+              "$date": "2023-04-18T06:43:33.240Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [52]: Fed BDR Push = False, 25 records published to Dandjoo."
+          }
+        ],
+        "mandatory_mappings_locked": true,
+        "curation_complete": true,
+        "errors": null
+      }
+    ],
+    "current_curation": {
+      "_id": {
+        "$oid": "643e3b5321412bf96831c2e7"
+      },
+      "persistent_id": "2023ESGoTc314d5a",
+      "creation_time": {
+        "$date": "2023-04-18T06:40:19.799Z"
+      },
+      "last_updated": {
+        "$date": "2023-04-18T06:43:33.241Z"
+      },
+      "assigned_to": "52",
+      "status": "PUBLISHED",
+      "index": 0,
+      "submission_id": "2023ESCx272b2d67",
+      "mappings": {
+        "location": {
+          "latitude": "dwc:decimalLatitude",
+          "longitude": "dwc:decimalLongitude"
+        },
+        "taxon": {
+          "field_scientific_name": "dwc:scientificName"
+        },
+        "date_observed_collected": "dwc:eventDate",
+        "sub_species": null,
+        "count": null,
+        "method_protocol": null,
+        "identification_basis": null,
+        "field_identification": "NAME",
+        "date_identified": null,
+        "collector": "COLLECTOR",
+        "identified_by": null,
+        "identification_ambiguity": null,
+        "identification_notes": "DESCRIPTIO",
+        "scientific_name_publisher": null,
+        "taxonomic_rank": null,
+        "organism_remarks": "COMMENTS",
+        "presence_absence": null,
+        "preparations": null,
+        "genomic_sequence_information": null,
+        "life_stage": null,
+        "reproductive_state": null,
+        "native_introduced_feral": null,
+        "geographic_uncertainty": "ACCURACY_M",
+        "area_locality_of_occurrence": "SITE_NAME",
+        "habitat": "LANDFORM",
+        "human_observation_id": "SRC_REC_ID",
+        "specimen_id": "VOUCHER_SP"
+      },
+      "metadata": {
+        "submitter": "DBCA (Biodiversity, Conservation and Attractions)",
+        "dataset": "Threatened Flora Seed Centre Observations",
+        "comments": null,
+        "datatype": "Species occurrence data",
+        "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2023ESCx272b2d67/TFSC_OBS_DUPLICATEDRECORDS.xlsx",
+        "datum": "WGS84",
+        "rights_holder": "DBCA (Biodiversity, Conservation and Attractions)"
+      },
+      "comments": [
+        {
+          "timestamp": {
+            "$date": "2023-04-18T06:40:19.800Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curation created."
+        },
+        {
+          "timestamp": {
+            "$date": "2023-04-18T06:41:33.805Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [52]: Mappings locked, curation now IN_PROGRESS"
+        },
+        {
+          "timestamp": {
+            "$date": "2023-04-18T06:43:22.919Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [52]: Reassigned from None to 52"
+        },
+        {
+          "timestamp": {
+            "$date": "2023-04-18T06:43:28.342Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [52]: Curation marked complete."
+        },
+        {
+          "timestamp": {
+            "$date": "2023-04-18T06:43:33.240Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [52]: Fed BDR Push = False, 25 records published to Dandjoo."
+        }
+      ],
+      "mandatory_mappings_locked": true,
+      "curation_complete": true,
+      "errors": null
+    },
+    "current_curation_index": 0,
+    "last_updated": {
+      "$date": "2023-04-18T06:43:33.242Z"
+    },
+    "metadata": {
+      "submitter": "DBCA (Biodiversity, Conservation and Attractions)",
+      "dataset": "Threatened Flora Seed Centre Observations",
+      "comments": null,
+      "datatype": "Species occurrence data",
+      "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2023ESCx272b2d67/TFSC_OBS_DUPLICATEDRECORDS.xlsx",
+      "datum": "WGS84",
+      "rights_holder": "DBCA (Biodiversity, Conservation and Attractions)"
+    },
+    "original_mappings": {
+      "location": {
+        "latitude": "dwc:decimalLatitude",
+        "longitude": "dwc:decimalLongitude"
+      },
+      "taxon": {
+        "field_scientific_name": "dwc:scientificName"
+      },
+      "date_observed_collected": "dwc:eventDate",
+      "sub_species": null,
+      "count": null,
+      "method_protocol": null,
+      "identification_basis": null,
+      "field_identification": null,
+      "date_identified": null,
+      "collector": null,
+      "identified_by": null,
+      "identification_ambiguity": null,
+      "identification_notes": null,
+      "scientific_name_publisher": null,
+      "taxonomic_rank": null,
+      "organism_remarks": null,
+      "presence_absence": null,
+      "preparations": null,
+      "genomic_sequence_information": null,
+      "life_stage": null,
+      "reproductive_state": null,
+      "native_introduced_feral": null,
+      "geographic_uncertainty": null,
+      "area_locality_of_occurrence": null,
+      "habitat": null,
+      "human_observation_id": null,
+      "specimen_id": null
+    },
+    "status": "PUBLISHED",
+    "submitter_id": 52
+  },
+  {
+    "persistent_id": "2023EcBP58fc02ce",
+    "bundles": [],
+    "creation_time": {
+      "$date": "2023-04-28T01:15:56.588Z"
+    },
+    "curations": [
+      {
+        "_id": {
+          "$oid": "644b1f235fbf2ac30ab67658"
+        },
+        "persistent_id": "2023EcBTf4b375bf",
+        "creation_time": {
+          "$date": "2023-04-28T01:19:31.308Z"
+        },
+        "last_updated": {
+          "$date": "2023-04-28T01:21:29.144Z"
+        },
+        "assigned_to": null,
+        "status": "PUBLISHED",
+        "index": 0,
+        "submission_id": "2023EcBP58fc02ce",
+        "mappings": {
+          "location": {
+            "latitude": "dwc:decimalLatitude",
+            "longitude": "dwc:decimalLongitude"
+          },
+          "taxon": {
+            "field_scientific_name": "NAME"
+          },
+          "date_observed_collected": "dwc:eventDate",
+          "sub_species": null,
+          "count": null,
+          "method_protocol": null,
+          "identification_basis": null,
+          "field_identification": null,
+          "date_identified": null,
+          "collector": "COLLECTOR",
+          "identified_by": null,
+          "identification_ambiguity": null,
+          "identification_notes": null,
+          "scientific_name_publisher": null,
+          "taxonomic_rank": null,
+          "organism_remarks": "DESCRIPTIO",
+          "presence_absence": null,
+          "preparations": null,
+          "genomic_sequence_information": null,
+          "life_stage": null,
+          "reproductive_state": null,
+          "native_introduced_feral": null,
+          "geographic_uncertainty": "ACCURACY_M",
+          "area_locality_of_occurrence": "LONG_LOCAT",
+          "habitat": null,
+          "human_observation_id": null,
+          "specimen_id": null
+        },
+        "metadata": {
+          "submitter": "DBCA (Biodiversity, Conservation and Attractions)",
+          "dataset": "Threatened Flora Seed Centre Observations",
+          "comments": null,
+          "datatype": "Species occurrence data",
+          "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2023EcBP58fc02ce/TFSC_OBS_vrsn4_part2_noDups-ver2.xlsx",
+          "datum": "WGS84",
+          "rights_holder": "DBCA (Biodiversity, Conservation and Attractions)"
+        },
+        "comments": [
+          {
+            "timestamp": {
+              "$date": "2023-04-28T01:19:31.309Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curation created."
+          },
+          {
+            "timestamp": {
+              "$date": "2023-04-28T01:21:08.890Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [10]: Mappings locked, curation now IN_PROGRESS"
+          },
+          {
+            "timestamp": {
+              "$date": "2023-04-28T01:21:15.189Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [10]: Curation marked complete."
+          },
+          {
+            "timestamp": {
+              "$date": "2023-04-28T01:21:29.143Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [10]: Fed BDR Push = False, 47 records published to Dandjoo."
+          }
+        ],
+        "mandatory_mappings_locked": true,
+        "curation_complete": true,
+        "errors": null
+      }
+    ],
+    "current_curation": {
+      "_id": {
+        "$oid": "644b1f235fbf2ac30ab67658"
+      },
+      "persistent_id": "2023EcBTf4b375bf",
+      "creation_time": {
+        "$date": "2023-04-28T01:19:31.308Z"
+      },
+      "last_updated": {
+        "$date": "2023-04-28T01:21:29.144Z"
+      },
+      "assigned_to": null,
+      "status": "PUBLISHED",
+      "index": 0,
+      "submission_id": "2023EcBP58fc02ce",
+      "mappings": {
+        "location": {
+          "latitude": "dwc:decimalLatitude",
+          "longitude": "dwc:decimalLongitude"
+        },
+        "taxon": {
+          "field_scientific_name": "NAME"
+        },
+        "date_observed_collected": "dwc:eventDate",
+        "sub_species": null,
+        "count": null,
+        "method_protocol": null,
+        "identification_basis": null,
+        "field_identification": null,
+        "date_identified": null,
+        "collector": "COLLECTOR",
+        "identified_by": null,
+        "identification_ambiguity": null,
+        "identification_notes": null,
+        "scientific_name_publisher": null,
+        "taxonomic_rank": null,
+        "organism_remarks": "DESCRIPTIO",
+        "presence_absence": null,
+        "preparations": null,
+        "genomic_sequence_information": null,
+        "life_stage": null,
+        "reproductive_state": null,
+        "native_introduced_feral": null,
+        "geographic_uncertainty": "ACCURACY_M",
+        "area_locality_of_occurrence": "LONG_LOCAT",
+        "habitat": null,
+        "human_observation_id": null,
+        "specimen_id": null
+      },
+      "metadata": {
+        "submitter": "DBCA (Biodiversity, Conservation and Attractions)",
+        "dataset": "Threatened Flora Seed Centre Observations",
+        "comments": null,
+        "datatype": "Species occurrence data",
+        "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2023EcBP58fc02ce/TFSC_OBS_vrsn4_part2_noDups-ver2.xlsx",
+        "datum": "WGS84",
+        "rights_holder": "DBCA (Biodiversity, Conservation and Attractions)"
+      },
+      "comments": [
+        {
+          "timestamp": {
+            "$date": "2023-04-28T01:19:31.309Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curation created."
+        },
+        {
+          "timestamp": {
+            "$date": "2023-04-28T01:21:08.890Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [10]: Mappings locked, curation now IN_PROGRESS"
+        },
+        {
+          "timestamp": {
+            "$date": "2023-04-28T01:21:15.189Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [10]: Curation marked complete."
+        },
+        {
+          "timestamp": {
+            "$date": "2023-04-28T01:21:29.143Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [10]: Fed BDR Push = False, 47 records published to Dandjoo."
+        }
+      ],
+      "mandatory_mappings_locked": true,
+      "curation_complete": true,
+      "errors": null
+    },
+    "current_curation_index": 0,
+    "last_updated": {
+      "$date": "2023-04-28T01:21:29.144Z"
+    },
+    "metadata": {
+      "submitter": "DBCA (Biodiversity, Conservation and Attractions)",
+      "dataset": "Threatened Flora Seed Centre Observations",
+      "comments": null,
+      "datatype": "Species occurrence data",
+      "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2023EcBP58fc02ce/TFSC_OBS_vrsn4_part2_noDups-ver2.xlsx",
+      "datum": "WGS84",
+      "rights_holder": "DBCA (Biodiversity, Conservation and Attractions)"
+    },
+    "original_mappings": {
+      "location": {
+        "latitude": "dwc:decimalLatitude",
+        "longitude": "dwc:decimalLongitude"
+      },
+      "taxon": {
+        "field_scientific_name": "NAME"
+      },
+      "date_observed_collected": "dwc:eventDate",
+      "sub_species": null,
+      "count": null,
+      "method_protocol": null,
+      "identification_basis": null,
+      "field_identification": null,
+      "date_identified": null,
+      "collector": null,
+      "identified_by": null,
+      "identification_ambiguity": null,
+      "identification_notes": null,
+      "scientific_name_publisher": null,
+      "taxonomic_rank": null,
+      "organism_remarks": null,
+      "presence_absence": null,
+      "preparations": null,
+      "genomic_sequence_information": null,
+      "life_stage": null,
+      "reproductive_state": null,
+      "native_introduced_feral": null,
+      "geographic_uncertainty": null,
+      "area_locality_of_occurrence": null,
+      "habitat": null,
+      "human_observation_id": null,
+      "specimen_id": null
+    },
+    "status": "PUBLISHED",
+    "submitter_id": 10
+  },
+  {
+    "persistent_id": "2023EcBRa60ccac3",
+    "bundles": [],
+    "creation_time": {
+      "$date": "2023-04-28T01:17:26.396Z"
+    },
+    "curations": [
+      {
+        "_id": {
+          "$oid": "644b1fb25fbf2ac30ab67659"
+        },
+        "persistent_id": "2023EcBV372e99ca",
+        "creation_time": {
+          "$date": "2023-04-28T01:21:54.470Z"
+        },
+        "last_updated": {
+          "$date": "2023-04-28T01:25:39.307Z"
+        },
+        "assigned_to": null,
+        "status": "PUBLISHED",
+        "index": 0,
+        "submission_id": "2023EcBRa60ccac3",
+        "mappings": {
+          "location": {
+            "latitude": "dwc:decimalLatitude",
+            "longitude": "dwc:decimalLongitude"
+          },
+          "taxon": {
+            "field_scientific_name": "NAME"
+          },
+          "date_observed_collected": "dwc:eventDate",
+          "sub_species": null,
+          "count": null,
+          "method_protocol": null,
+          "identification_basis": null,
+          "field_identification": null,
+          "date_identified": null,
+          "collector": "COLLECTOR",
+          "identified_by": null,
+          "identification_ambiguity": null,
+          "identification_notes": null,
+          "scientific_name_publisher": null,
+          "taxonomic_rank": null,
+          "organism_remarks": "DESCRIPTIO",
+          "presence_absence": null,
+          "preparations": null,
+          "genomic_sequence_information": null,
+          "life_stage": null,
+          "reproductive_state": null,
+          "native_introduced_feral": null,
+          "geographic_uncertainty": "ACCURACY_M",
+          "area_locality_of_occurrence": "LONG_LOCAT",
+          "habitat": null,
+          "human_observation_id": null,
+          "specimen_id": null
+        },
+        "metadata": {
+          "submitter": "DBCA (Biodiversity, Conservation and Attractions)",
+          "dataset": "Threatened Flora Seed Centre Observations",
+          "comments": null,
+          "datatype": "Species occurrence data",
+          "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2023EcBRa60ccac3/TFSC_OBS_vrsn3_part2_noDups-ver2.xlsx",
+          "datum": "WGS84",
+          "rights_holder": "DBCA (Biodiversity, Conservation and Attractions)"
+        },
+        "comments": [
+          {
+            "timestamp": {
+              "$date": "2023-04-28T01:21:54.472Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curation created."
+          },
+          {
+            "timestamp": {
+              "$date": "2023-04-28T01:23:46.761Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [10]: Mappings locked, curation now IN_PROGRESS"
+          },
+          {
+            "timestamp": {
+              "$date": "2023-04-28T01:25:26.195Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [10]: Curation marked complete."
+          },
+          {
+            "timestamp": {
+              "$date": "2023-04-28T01:25:39.305Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [10]: Fed BDR Push = False, 85 records published to Dandjoo."
+          }
+        ],
+        "mandatory_mappings_locked": true,
+        "curation_complete": true,
+        "errors": null
+      }
+    ],
+    "current_curation": {
+      "_id": {
+        "$oid": "644b1fb25fbf2ac30ab67659"
+      },
+      "persistent_id": "2023EcBV372e99ca",
+      "creation_time": {
+        "$date": "2023-04-28T01:21:54.470Z"
+      },
+      "last_updated": {
+        "$date": "2023-04-28T01:25:39.307Z"
+      },
+      "assigned_to": null,
+      "status": "PUBLISHED",
+      "index": 0,
+      "submission_id": "2023EcBRa60ccac3",
+      "mappings": {
+        "location": {
+          "latitude": "dwc:decimalLatitude",
+          "longitude": "dwc:decimalLongitude"
+        },
+        "taxon": {
+          "field_scientific_name": "NAME"
+        },
+        "date_observed_collected": "dwc:eventDate",
+        "sub_species": null,
+        "count": null,
+        "method_protocol": null,
+        "identification_basis": null,
+        "field_identification": null,
+        "date_identified": null,
+        "collector": "COLLECTOR",
+        "identified_by": null,
+        "identification_ambiguity": null,
+        "identification_notes": null,
+        "scientific_name_publisher": null,
+        "taxonomic_rank": null,
+        "organism_remarks": "DESCRIPTIO",
+        "presence_absence": null,
+        "preparations": null,
+        "genomic_sequence_information": null,
+        "life_stage": null,
+        "reproductive_state": null,
+        "native_introduced_feral": null,
+        "geographic_uncertainty": "ACCURACY_M",
+        "area_locality_of_occurrence": "LONG_LOCAT",
+        "habitat": null,
+        "human_observation_id": null,
+        "specimen_id": null
+      },
+      "metadata": {
+        "submitter": "DBCA (Biodiversity, Conservation and Attractions)",
+        "dataset": "Threatened Flora Seed Centre Observations",
+        "comments": null,
+        "datatype": "Species occurrence data",
+        "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2023EcBRa60ccac3/TFSC_OBS_vrsn3_part2_noDups-ver2.xlsx",
+        "datum": "WGS84",
+        "rights_holder": "DBCA (Biodiversity, Conservation and Attractions)"
+      },
+      "comments": [
+        {
+          "timestamp": {
+            "$date": "2023-04-28T01:21:54.472Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curation created."
+        },
+        {
+          "timestamp": {
+            "$date": "2023-04-28T01:23:46.761Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [10]: Mappings locked, curation now IN_PROGRESS"
+        },
+        {
+          "timestamp": {
+            "$date": "2023-04-28T01:25:26.195Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [10]: Curation marked complete."
+        },
+        {
+          "timestamp": {
+            "$date": "2023-04-28T01:25:39.305Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [10]: Fed BDR Push = False, 85 records published to Dandjoo."
+        }
+      ],
+      "mandatory_mappings_locked": true,
+      "curation_complete": true,
+      "errors": null
+    },
+    "current_curation_index": 0,
+    "last_updated": {
+      "$date": "2023-04-28T01:25:39.307Z"
+    },
+    "metadata": {
+      "submitter": "DBCA (Biodiversity, Conservation and Attractions)",
+      "dataset": "Threatened Flora Seed Centre Observations",
+      "comments": null,
+      "datatype": "Species occurrence data",
+      "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2023EcBRa60ccac3/TFSC_OBS_vrsn3_part2_noDups-ver2.xlsx",
+      "datum": "WGS84",
+      "rights_holder": "DBCA (Biodiversity, Conservation and Attractions)"
+    },
+    "original_mappings": {
+      "location": {
+        "latitude": "dwc:decimalLatitude",
+        "longitude": "dwc:decimalLongitude"
+      },
+      "taxon": {
+        "field_scientific_name": "NAME"
+      },
+      "date_observed_collected": "dwc:eventDate",
+      "sub_species": null,
+      "count": null,
+      "method_protocol": null,
+      "identification_basis": null,
+      "field_identification": null,
+      "date_identified": null,
+      "collector": null,
+      "identified_by": null,
+      "identification_ambiguity": null,
+      "identification_notes": null,
+      "scientific_name_publisher": null,
+      "taxonomic_rank": null,
+      "organism_remarks": null,
+      "presence_absence": null,
+      "preparations": null,
+      "genomic_sequence_information": null,
+      "life_stage": null,
+      "reproductive_state": null,
+      "native_introduced_feral": null,
+      "geographic_uncertainty": null,
+      "area_locality_of_occurrence": null,
+      "habitat": null,
+      "human_observation_id": null,
+      "specimen_id": null
+    },
+    "status": "PUBLISHED",
+    "submitter_id": 10
+  },
+  {
+    "persistent_id": "qcLocationTestData",
+    "bundles": [
+      "Revisit archived"
+    ],
+    "creation_time": {
+      "$date": "2022-06-15T15:18:37.171Z"
+    },
+    "curations": [
+      {
+        "_id": {
+          "$oid": "62aadb0c2eb2b553830f1427"
+        },
+        "persistent_id": "2022GQHaE187c9e9",
+        "creation_time": {
+          "$date": "2022-06-15T15:18:37.171Z"
+        },
+        "last_updated": {
+          "$date": "2022-09-02T16:17:10.722Z"
+        },
+        "assigned_to": null,
+        "status": "PUBLISHED",
+        "index": 0,
+        "submission_id": "2022GQHZG4fa29c8",
+        "mappings": {
+          "location": {
+            "latitude": "dwc:decimalLatitude",
+            "longitude": "dwc:decimalLongitude"
+          },
+          "taxon": {
+            "field_scientific_name": "dwc:scientificName"
+          },
+          "date_observed_collected": "dwc:eventDate",
+          "sub_species": null,
+          "count": null,
+          "method_protocol": null,
+          "identification_basis": null,
+          "field_identification": null,
+          "date_identified": null,
+          "collector": "COLLECTOR",
+          "identified_by": null,
+          "identification_ambiguity": null,
+          "identification_notes": null,
+          "scientific_name_publisher": "AUTHOR",
+          "taxonomic_rank": null,
+          "organism_remarks": null,
+          "presence_absence": null,
+          "preparations": null,
+          "genomic_sequence_information": null,
+          "life_stage": null,
+          "reproductive_state": null,
+          "native_introduced_feral": "NATURALISD",
+          "geographic_uncertainty": "ACCURACY_M",
+          "area_locality_of_occurrence": "SITE_NAME",
+          "habitat": null,
+          "human_observation_id": null,
+          "specimen_id": null
+        },
+        "metadata": {
+          "submitter": "DBCA (Biodiversity Conservation & Attractions)",
+          "dataset": "Threatened Flora Seed Centre Observations",
+          "comments": "Initial data seed with API",
+          "datatype": "Species occurrence data",
+          "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2022GQHZG4fa29c8/TFSC_OBS_noDups-ver5.csv",
+          "datum": "WGS84",
+          "rights_holder": null
+        },
+        "comments": [
+          {
+            "timestamp": {
+              "$date": "2022-06-15T15:18:37.776Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curation created."
+          },
+          {
+            "timestamp": {
+              "$date": "2022-06-15T15:18:37.776Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [None]: Mappings locked, curation now IN_PROGRESS"
+          },
+          {
+            "timestamp": {
+              "$date": "2022-06-15T15:18:37.776Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [None]: Curation marked complete."
+          },
+          {
+            "timestamp": {
+              "$date": "2022-06-15T15:18:37.776Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Records published to Federal BRD with reference ID b2dcffcc-120d-4edf-8075-998e7154da77"
+          },
+          {
+            "timestamp": {
+              "$date": "2022-06-21T08:04:30.891Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Records published to Federal BDR with reference ID e1378fe3-edcb-4c6c-baf0-d88d578c00d4"
+          },
+          {
+            "timestamp": {
+              "$date": "2022-09-02T16:17:10.722Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [ANONYMOUS]: Records published to Federal BDR with reference ID a47c03ad-c5e7-4bf3-a045-0eeb32a9556f"
+          }
+        ],
+        "mandatory_mappings_locked": true,
+        "curation_complete": true,
+        "errors": null
+      }
+    ],
+    "current_curation": {
+      "_id": {
+        "$oid": "62aadb0c2eb2b553830fcf4a"
+      },
+      "persistent_id": "2022GQHaE187c9e9",
+      "creation_time": {
+        "$date": "2022-06-15T15:18:37.171Z"
+      },
+      "last_updated": {
+        "$date": "2022-09-02T16:17:10.722Z"
+      },
+      "assigned_to": null,
+      "status": "PUBLISHED",
+      "index": 0,
+      "submission_id": "2022GQHZG4fa29c8",
+      "mappings": {
+        "location": {
+          "latitude": "dwc:decimalLatitude",
+          "longitude": "dwc:decimalLongitude"
+        },
+        "taxon": {
+          "field_scientific_name": "dwc:scientificName"
+        },
+        "date_observed_collected": "dwc:eventDate",
+        "sub_species": null,
+        "count": null,
+        "method_protocol": null,
+        "identification_basis": null,
+        "field_identification": null,
+        "date_identified": null,
+        "collector": "COLLECTOR",
+        "identified_by": null,
+        "identification_ambiguity": null,
+        "identification_notes": null,
+        "scientific_name_publisher": "AUTHOR",
+        "taxonomic_rank": null,
+        "organism_remarks": null,
+        "presence_absence": null,
+        "preparations": null,
+        "genomic_sequence_information": null,
+        "life_stage": null,
+        "reproductive_state": null,
+        "native_introduced_feral": "NATURALISD",
+        "geographic_uncertainty": "ACCURACY_M",
+        "area_locality_of_occurrence": "SITE_NAME",
+        "habitat": null,
+        "human_observation_id": null,
+        "specimen_id": null
+      },
+      "metadata": {
+        "submitter": "DBCA (Biodiversity, Conservation and Attractions)",
+        "dataset": "Threatened Flora Seed Centre Observations",
+        "comments": "Initial data seed with API",
+        "datatype": "Species occurrence data",
+        "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2022GQHZG4fa29c8/TFSC_OBS_noDups-ver5.csv",
+        "datum": "WGS84",
+        "rights_holder": null
+      },
+      "comments": [
+        {
+          "timestamp": {
+            "$date": "2022-06-15T15:18:37.776Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curation created."
+        },
+        {
+          "timestamp": {
+            "$date": "2022-06-15T15:18:37.776Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [None]: Mappings locked, curation now IN_PROGRESS"
+        },
+        {
+          "timestamp": {
+            "$date": "2022-06-15T15:18:37.776Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [None]: Curation marked complete."
+        },
+        {
+          "timestamp": {
+            "$date": "2022-06-15T15:18:37.776Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Records published to Federal BRD with reference ID b2dcffcc-120d-4edf-8075-998e7154da77"
+        },
+        {
+          "timestamp": {
+            "$date": "2022-06-21T08:04:30.891Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Records published to Federal BDR with reference ID e1378fe3-edcb-4c6c-baf0-d88d578c00d4"
+        },
+        {
+          "timestamp": {
+            "$date": "2022-09-02T16:17:10.722Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [ANONYMOUS]: Records published to Federal BDR with reference ID a47c03ad-c5e7-4bf3-a045-0eeb32a9556f"
+        }
+      ],
+      "mandatory_mappings_locked": true,
+      "curation_complete": true,
+      "errors": null
+    },
+    "current_curation_index": 0,
+    "last_updated": {
+      "$date": "2022-12-16T02:46:00.248Z"
+    },
+    "metadata": {
+      "submitter": "DBCA (Biodiversity Conservation & Attractions)",
+      "dataset": "Threatened Flora Seed Centre Observations",
+      "comments": "Initial data seed with API",
+      "datatype": "Species occurrence data",
+      "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2022GQHZG4fa29c8/TFSC_OBS_noDups-ver5.csv",
+      "datum": "WGS84"
+    },
+    "original_mappings": {
+      "location": {
+        "latitude": "dwc:decimalLatitude",
+        "longitude": "dwc:decimalLongitude"
+      },
+      "taxon": {
+        "field_scientific_name": "dwc:scientificName"
+      },
+      "date_observed_collected": "dwc:eventDate",
+      "sub_species": null,
+      "count": null,
+      "method_protocol": null,
+      "identification_basis": null,
+      "field_identification": null,
+      "date_identified": null,
+      "collector": "COLLECTOR",
+      "identified_by": null,
+      "identification_ambiguity": null,
+      "identification_notes": null,
+      "scientific_name_publisher": "AUTHOR",
+      "taxonomic_rank": null,
+      "organism_remarks": null,
+      "presence_absence": null,
+      "preparations": null,
+      "genomic_sequence_information": null,
+      "life_stage": null,
+      "reproductive_state": null,
+      "native_introduced_feral": "NATURALISD",
+      "geographic_uncertainty": "ACCURACY_M",
+      "area_locality_of_occurrence": "SITE_NAME",
+      "habitat": null
+    },
+    "status": "IN_PROGRESS",
+    "submitter_id": null
+  },
+  {
+    "persistent_id": "purge01",
+    "bundles": [
+      "Revisit archived"
+    ],
+    "creation_time": {
+      "$date": "2022-06-15T15:18:37.171Z"
+    },
+    "curations": [
+      {
+        "_id": {
+          "$oid": "62aadb0c2eb2b553830f1427"
+        },
+        "persistent_id": "2022GQHaE187c9e9",
+        "creation_time": {
+          "$date": "2022-06-15T15:18:37.171Z"
+        },
+        "last_updated": {
+          "$date": "2022-09-02T16:17:10.722Z"
+        },
+        "assigned_to": null,
+        "status": "PUBLISHED",
+        "index": 0,
+        "submission_id": "2022GQHZG4fa29c8",
+        "mappings": {
+          "location": {
+            "latitude": "dwc:decimalLatitude",
+            "longitude": "dwc:decimalLongitude"
+          },
+          "taxon": {
+            "field_scientific_name": "dwc:scientificName"
+          },
+          "date_observed_collected": "dwc:eventDate",
+          "sub_species": null,
+          "count": null,
+          "method_protocol": null,
+          "identification_basis": null,
+          "field_identification": null,
+          "date_identified": null,
+          "collector": "COLLECTOR",
+          "identified_by": null,
+          "identification_ambiguity": null,
+          "identification_notes": null,
+          "scientific_name_publisher": "AUTHOR",
+          "taxonomic_rank": null,
+          "organism_remarks": null,
+          "presence_absence": null,
+          "preparations": null,
+          "genomic_sequence_information": null,
+          "life_stage": null,
+          "reproductive_state": null,
+          "native_introduced_feral": "NATURALISD",
+          "geographic_uncertainty": "ACCURACY_M",
+          "area_locality_of_occurrence": "SITE_NAME",
+          "habitat": null,
+          "human_observation_id": null,
+          "specimen_id": null
+        },
+        "metadata": {
+          "submitter": "DBCA (Biodiversity Conservation & Attractions)",
+          "dataset": "Threatened Flora Seed Centre Observations",
+          "comments": "Initial data seed with API",
+          "datatype": "Species occurrence data",
+          "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2022GQHZG4fa29c8/TFSC_OBS_noDups-ver5.csv",
+          "datum": "WGS84",
+          "rights_holder": null
+        },
+        "comments": [
+          {
+            "timestamp": {
+              "$date": "2022-06-15T15:18:37.776Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curation created."
+          },
+          {
+            "timestamp": {
+              "$date": "2022-06-15T15:18:37.776Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [None]: Mappings locked, curation now IN_PROGRESS"
+          },
+          {
+            "timestamp": {
+              "$date": "2022-06-15T15:18:37.776Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [None]: Curation marked complete."
+          },
+          {
+            "timestamp": {
+              "$date": "2022-06-15T15:18:37.776Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Records published to Federal BRD with reference ID b2dcffcc-120d-4edf-8075-998e7154da77"
+          },
+          {
+            "timestamp": {
+              "$date": "2022-06-21T08:04:30.891Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Records published to Federal BDR with reference ID e1378fe3-edcb-4c6c-baf0-d88d578c00d4"
+          },
+          {
+            "timestamp": {
+              "$date": "2022-09-02T16:17:10.722Z"
+            },
+            "commenter": "SYSTEM",
+            "message": "Curator [ANONYMOUS]: Records published to Federal BDR with reference ID a47c03ad-c5e7-4bf3-a045-0eeb32a9556f"
+          }
+        ],
+        "mandatory_mappings_locked": true,
+        "curation_complete": true,
+        "errors": null
+      }
+    ],
+    "current_curation": {
+      "_id": {
+        "$oid": "62aadb0c2eb2b553830fcf4a"
+      },
+      "persistent_id": "2022GQHaE187c9e9",
+      "creation_time": {
+        "$date": "2022-06-15T15:18:37.171Z"
+      },
+      "last_updated": {
+        "$date": "2022-09-02T16:17:10.722Z"
+      },
+      "assigned_to": null,
+      "status": "PUBLISHED",
+      "index": 0,
+      "submission_id": "2022GQHZG4fa29c8",
+      "mappings": {
+        "location": {
+          "latitude": "dwc:decimalLatitude",
+          "longitude": "dwc:decimalLongitude"
+        },
+        "taxon": {
+          "field_scientific_name": "dwc:scientificName"
+        },
+        "date_observed_collected": "dwc:eventDate",
+        "sub_species": null,
+        "count": null,
+        "method_protocol": null,
+        "identification_basis": null,
+        "field_identification": null,
+        "date_identified": null,
+        "collector": "COLLECTOR",
+        "identified_by": null,
+        "identification_ambiguity": null,
+        "identification_notes": null,
+        "scientific_name_publisher": "AUTHOR",
+        "taxonomic_rank": null,
+        "organism_remarks": null,
+        "presence_absence": null,
+        "preparations": null,
+        "genomic_sequence_information": null,
+        "life_stage": null,
+        "reproductive_state": null,
+        "native_introduced_feral": "NATURALISD",
+        "geographic_uncertainty": "ACCURACY_M",
+        "area_locality_of_occurrence": "SITE_NAME",
+        "habitat": null,
+        "human_observation_id": null,
+        "specimen_id": null
+      },
+      "metadata": {
+        "submitter": "DBCA (Biodiversity, Conservation and Attractions)",
+        "dataset": "Threatened Flora Seed Centre Observations",
+        "comments": "Initial data seed with API",
+        "datatype": "Species occurrence data",
+        "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2022GQHZG4fa29c8/TFSC_OBS_noDups-ver5.csv",
+        "datum": "WGS84",
+        "rights_holder": null
+      },
+      "comments": [
+        {
+          "timestamp": {
+            "$date": "2022-06-15T15:18:37.776Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curation created."
+        },
+        {
+          "timestamp": {
+            "$date": "2022-06-15T15:18:37.776Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [None]: Mappings locked, curation now IN_PROGRESS"
+        },
+        {
+          "timestamp": {
+            "$date": "2022-06-15T15:18:37.776Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [None]: Curation marked complete."
+        },
+        {
+          "timestamp": {
+            "$date": "2022-06-15T15:18:37.776Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Records published to Federal BRD with reference ID b2dcffcc-120d-4edf-8075-998e7154da77"
+        },
+        {
+          "timestamp": {
+            "$date": "2022-06-21T08:04:30.891Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Records published to Federal BDR with reference ID e1378fe3-edcb-4c6c-baf0-d88d578c00d4"
+        },
+        {
+          "timestamp": {
+            "$date": "2022-09-02T16:17:10.722Z"
+          },
+          "commenter": "SYSTEM",
+          "message": "Curator [ANONYMOUS]: Records published to Federal BDR with reference ID a47c03ad-c5e7-4bf3-a045-0eeb32a9556f"
+        }
+      ],
+      "mandatory_mappings_locked": true,
+      "curation_complete": true,
+      "errors": null
+    },
+    "current_curation_index": 0,
+    "last_updated": {
+      "$date": "2022-12-16T02:46:00.248Z"
+    },
+    "metadata": {
+      "submitter": "DBCA (Biodiversity Conservation & Attractions)",
+      "dataset": "Threatened Flora Seed Centre Observations",
+      "comments": "Initial data seed with API",
+      "datatype": "Species occurrence data",
+      "sourcefile": "https://biostorage01.blob.core.windows.net/submissions-prod/2022GQHZG4fa29c8/TFSC_OBS_noDups-ver5.csv",
+      "datum": "WGS84"
+    },
+    "original_mappings": {
+      "location": {
+        "latitude": "dwc:decimalLatitude",
+        "longitude": "dwc:decimalLongitude"
+      },
+      "taxon": {
+        "field_scientific_name": "dwc:scientificName"
+      },
+      "date_observed_collected": "dwc:eventDate",
+      "sub_species": null,
+      "count": null,
+      "method_protocol": null,
+      "identification_basis": null,
+      "field_identification": null,
+      "date_identified": null,
+      "collector": "COLLECTOR",
+      "identified_by": null,
+      "identification_ambiguity": null,
+      "identification_notes": null,
+      "scientific_name_publisher": "AUTHOR",
+      "taxonomic_rank": null,
+      "organism_remarks": null,
+      "presence_absence": null,
+      "preparations": null,
+      "genomic_sequence_information": null,
+      "life_stage": null,
+      "reproductive_state": null,
+      "native_introduced_feral": "NATURALISD",
+      "geographic_uncertainty": "ACCURACY_M",
+      "area_locality_of_occurrence": "SITE_NAME",
+      "habitat": null
+    },
+    "status": "IN_PROGRESS",
+    "submitter_id": null
+  }]

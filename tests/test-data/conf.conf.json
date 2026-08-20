@@ -1,0 +1,43 @@
+[
+  {
+    "env_name": "local",
+    "description": "testing and development.",
+    "time_zone": "Australia/Perth",
+    "curation": {
+        "uri": "mongodb://curation:27017",
+        "db": "curation",
+        "records": "records",
+        "submissions": "submissions"
+    },
+    "deleted": {
+      "uri": "mongodb://curation:27017",
+      "db": "deleted",
+      "records": "records",
+      "submissions": "submissions"
+    },
+    "public": {
+        "uri": "mongodb://public:27017",
+        "db": "public",
+        "records": "records",
+        "submissions": "submissions"
+    },
+    "taxonomy": {
+      "uri": "mongodb://curation:27017",
+      "db": "curation",
+      "records": "taxonomy",
+      "submissions": "taxonomy"
+    },
+    "geospatial": {
+      "uri": "mongodb://conf:27017",
+      "db": "conf",
+      "records": "geospatial",
+      "wa_boundary_name": "wa_boundary"
+    },
+    "log": {
+      "uri": "mongodb://conf:27017",
+      "db": "conf",
+      "records": "log",
+      "submissions": "log"
+    }
+  }
+]
